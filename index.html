@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szybkie pytanko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="card">
+
+            <h2>Czy będziesz moją walentynką?</h2>
+            <div class="buttons">
+                <button id="yes" onclick="location.href='yay.html'">TAK</button>
+                <button id="no">NIE</button>
+            </div>
+
+            <p class="bottom" id="bottom">(chyba nie sie wstydzi)</p>
+        </div>
+    </main>
+
+    <script>
+        let hoverCount = 0
+
+        const no = document.getElementById("no")
+        const yes = document.getElementById("yes")
+        const bottom = document.getElementById("bottom")
+
+        function move_random(){
+            hoverCount++
+
+            no.style.position = "fixed"
+
+            const maxX = window.innerWidth - no.offsetWidth
+            const maxY = window.innerHeight - no.offsetHeight
+
+            let randomX = Math.random() * maxX;
+            let randomY = Math.random() * maxY;
+
+            no.style.left = randomX + "px"
+            no.style.top = randomY + "px"
+            yes.style.transform = `scale(${hoverCount*0.2+1})`
+
+            switch(hoverCount){
+                case 0:
+                    bottom.innerHTML = "(chyba nie sie wstydzi)"
+                    break
+                case 1:
+                    bottom.innerHTML = "no nie drażnij go"
+                    break
+                case 2:
+                    bottom.innerHTML = "no nie ma co"
+                    break
+                case 3:
+                    bottom.innerHTML = "serio nie da sie on"
+                    break
+                case 4:
+                    bottom.innerHTML = "no zostaw go w spokoju"
+                    break
+                case 5:
+                    bottom.innerHTML = "i tak wiem że chcesz"
+                    break
+            }
+        }
+        no.addEventListener("mouseover",move_random)
+    </script>
+</body>
+</html>

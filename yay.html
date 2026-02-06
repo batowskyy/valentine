@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="card">
+            <h1 id="title">Kocham ciebie!</h1>
+            <a href="index.html">
+                <button>POWRÓT</button>
+            </a>
+            <img class="gif" src="https://media.tenor.com/pdv5YIMB-hkAAAAj/cute.gif">
+        </div>
+        <script>
+            const title = document.getElementById("title")
+            function titleChange(){
+                list = [
+                    "Kocham ciebie!",
+                    "Jesteś najlepsza!",
+                    "Cudowna jesteś!",
+                    "Chce cie na zawsze!",
+                    "Ciesze sie że cie mam",
+                    "Niesamowita jesteś",
+                    "Najlepiej mi z tobą"
+                ]
+                randomTitle = list[Math.floor(Math.random() * list.length)]
+                title.innerHTML = randomTitle
+            }
+            setInterval(titleChange, 1000);
+        </script>
+    </main>
+</body>
+</html>

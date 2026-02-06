@@ -1,0 +1,55 @@
+#no{
+position: relative;
+}
+body{
+    background-color: palevioletred;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    margin: 0px;
+    height: 100vh;
+    width: 100%;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 2fr 1fr;
+    display: grid;
+}
+.card{
+    grid-column: 2/3;
+    grid-row: 2/3;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: white;
+    border-radius: 50px;
+    text-align: center;
+    padding: 40px;
+}
+button{
+    height: 75px;
+    width: 150px;
+    font-weight: bold;
+    color: white;
+
+    border-radius: 30px;
+    border: none;
+    background-color: pink;
+    transition: 0.4s;
+}
+button:hover{
+    background-color: greenyellow;
+    transition: 0.4s;
+
+}
+.bottom{
+    margin-top: auto;
+    font-size: 20px;
+}
+h1{
+    font-size: 45px;
+}
+h2{
+    margin-bottom: 30px;
+    font-size: 35px
+}
